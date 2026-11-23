@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/tt-a1i/archify",
   "ref": "main",
-  "commit": "8509a3d63e763b4d454ea9aafa1f939545fcb1ea",
-  "skillTree": "03645a096811664da641153a4a42e862c4a6bc62",
-  "version": "3.2.0",
-  "pluginVersion": "3.2.0+upstream.03645a096811.packaging.2"
+  "commit": "6cafc5a9875a795c6932ac0c196dacf3097fafe6",
+  "skillTree": "d3e9c89dd9510a64c1114d685b68ebf1887f135e",
+  "version": "3.3.0",
+  "pluginVersion": "3.3.0+upstream.d3e9c89dd951.packaging.2"
 }
