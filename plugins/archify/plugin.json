@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "archify",
-  "version": "3.3.0+upstream.d3e9c89dd951.packaging.2",
+  "version": "3.3.1+upstream.193c697e9362.packaging.2",
   "description": "Create interactive architecture, workflow and sequence diagrams, or source-backed one-page explainers.",
   "author": {
     "name": "Archify contributors"
