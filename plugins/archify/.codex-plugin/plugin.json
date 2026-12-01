@@ -1,6 +1,6 @@
 {
   "name": "archify",
-  "version": "3.3.2+upstream.e91df37318f9.packaging.2",
+  "version": "3.3.3+upstream.5fc7ba05be78.packaging.2",
   "description": "Create interactive architecture, workflow and sequence diagrams, or source-backed one-page explainers.",
   "author": {
     "name": "Archify contributors"
